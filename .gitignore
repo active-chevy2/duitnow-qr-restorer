@@ -1,1 +1,8 @@
 dummy.txt
+.env
+.env.*
+*.env
+credentials.json
+*.pem
+*.key
+.credentials
