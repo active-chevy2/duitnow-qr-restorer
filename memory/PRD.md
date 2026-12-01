@@ -27,6 +27,11 @@ Files changed:
 - localStorage keys prefixed `duitnow-qr-restorer-*`
 - Docker artefacts (image, container, port env var) reference new brand
 
+### 2026-12 — 502 Bug Fix (OpenShip routing)
+- Reverted `docker-compose.yml` service name, container name, image name, and port env var back to `tukarqr`
+- Root cause: OpenShip's internal nginx proxy was configured to route to container named `tukarqr`; renaming broke routing
+- All user-visible brand text ("DuitNow QR Restorer") preserved; Docker infrastructure naming kept as `tukarqr` for compatibility
+
 ## Backlog / Future
 - P2: Update any social meta tags (og:title, twitter:title) to match new brand
 - P2: Consider adding a favicon/logo that reflects the DuitNow QR Restorer branding

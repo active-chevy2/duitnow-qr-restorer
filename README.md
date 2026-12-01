@@ -10,7 +10,7 @@ Easily upgrade your current or low-quality DuitNow QR codes to crisp, high-quali
 
 1. Copy the example settings: `cp .env.example .env`
 2. Build and start: `docker compose up -d --build`
-3. Open http://127.0.0.1:8088 (or the port you set in `DUITNOW_QR_RESTORER_PORT`).
+3. Open http://127.0.0.1:8088 (or the port you set in `TUKARQR_PORT`).
 
 Put your reverse proxy (for example YunoHost's nginx) in front of `http://127.0.0.1:8088` and serve it over HTTPS. Copy and camera access need HTTPS on a real domain. `localhost` also works.
 
