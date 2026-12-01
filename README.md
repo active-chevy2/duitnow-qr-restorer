@@ -1,4 +1,4 @@
-# Tukar QR (self-hosted)
+# DuitNow QR Restorer
 
 Turn blurry DuitNow QR photos into clear QR codes you can scan again. Everything runs in the browser. Images are never uploaded.
 
