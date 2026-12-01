@@ -1,4 +1,4 @@
-/* Tukar QR: page logic. Plain browser JavaScript, no framework. */
+/* DuitNow QR Restorer: page logic. Plain browser JavaScript, no framework. */
 (function () {
   'use strict';
 
@@ -14,10 +14,10 @@
   const HARD_MAX_DIM = 4096; // larger photos are refused
 
   const KEYS = {
-    settings: 'tukarqr-settings',
-    rated: 'tukarqr-rated',
-    welcomed: 'tukarqr-welcomed',
-    alertHidden: 'tukarqr-alert-hidden',
+    settings: 'duitnow-qr-restorer-settings',
+    rated: 'duitnow-qr-restorer-rated',
+    welcomed: 'duitnow-qr-restorer-welcomed',
+    alertHidden: 'duitnow-qr-restorer-alert-hidden',
   };
 
   const DEFAULT_SETTINGS = {

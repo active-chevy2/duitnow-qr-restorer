@@ -1,12 +1,12 @@
 services:
-  tukarqr:
+  duitnow-qr-restorer:
     build: .
-    image: tukarqr:local
-    container_name: tukarqr
+    image: duitnow-qr-restorer:local
+    container_name: duitnow-qr-restorer
     restart: unless-stopped
     # Only listens on this machine. Point your reverse proxy at it.
     ports:
-      - "127.0.0.1:${TUKARQR_PORT:-8088}:3000"
+      - "127.0.0.1:${DUITNOW_QR_RESTORER_PORT:-8088}:3000"
     environment:
       PORT: "3000"
       HOST: "0.0.0.0"
