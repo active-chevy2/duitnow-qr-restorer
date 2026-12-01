@@ -1,6 +1,6 @@
 # DuitNow QR Restorer
 
-Turn blurry DuitNow QR photos into clear QR codes you can scan again. Everything runs in the browser. Images are never uploaded.
+Easily upgrade your existing or low-quality DuitNow QR codes to crisp, high-quality vector images—all done right in your browser. Plus, your images stay private and are never uploaded anywhere.
 
 ## Run it
 
