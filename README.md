@@ -1,6 +1,6 @@
 # DuitNow QR Restorer
 
-Easily upgrade your existing or low-quality DuitNow QR codes to crisp, high-quality vector images—all done right in your browser. Plus, your images stay private and are never uploaded anywhere.
+Easily upgrade your current or low-quality DuitNow QR codes to crisp, high-quality images right in your browser. Don’t worry—your images stay private and are never uploaded anywhere.
 
 ## Run it
 
