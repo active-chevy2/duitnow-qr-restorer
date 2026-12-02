@@ -32,11 +32,14 @@ const MIME_TYPES = {
   '.css': 'text/css; charset=utf-8',
   '.js': 'text/javascript; charset=utf-8',
   '.json': 'application/json; charset=utf-8',
+  '.webmanifest': 'application/manifest+json; charset=utf-8',
   '.png': 'image/png',
   '.svg': 'image/svg+xml',
   '.ico': 'image/x-icon',
   '.txt': 'text/plain; charset=utf-8',
 };
+
+const NO_CACHE_PATHS = new Set(['sw.js', 'manifest.webmanifest']);
 
 const SECURITY_HEADERS = {
   'X-Content-Type-Options': 'nosniff',
@@ -230,11 +233,14 @@ function serveStatic(req, res, pathname) {
     if (err || !stats.isFile()) return notFound(res);
 
     const ext = path.extname(filePath).toLowerCase();
+    const webPath = path.relative(PUBLIC_DIR, filePath).split(path.sep).join('/');
+    // The service worker and manifest must be revalidated, so updates reach installed apps.
+    const revalidate = ext === '.html' || NO_CACHE_PATHS.has(webPath);
     res.writeHead(200, {
       ...SECURITY_HEADERS,
       'Content-Type': MIME_TYPES[ext] || 'application/octet-stream',
       'Content-Length': stats.size,
-      'Cache-Control': ext === '.html' ? 'no-cache' : 'public, max-age=86400',
+      'Cache-Control': revalidate ? 'no-cache' : 'public, max-age=86400',
     });
 
     if (req.method === 'HEAD') return res.end();
