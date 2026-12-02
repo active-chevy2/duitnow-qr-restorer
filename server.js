@@ -1,7 +1,7 @@
 'use strict';
 
 /*
- * Tukar QR: static file server and rating relay.
+ * DuitNow QR Restorer: static file server and rating relay.
  * Uses only Node's built-in modules at runtime.
  */
 
@@ -159,7 +159,7 @@ function buildDiscordPayload({ value, feedback, locale }) {
   return {
     embeds: [
       {
-        title: 'Tukar QR rating',
+        title: 'DuitNow QR Restorer rating',
         description: lines.join('\n').slice(0, 4000),
         color: 0xec4899,
       },
@@ -279,7 +279,7 @@ const server = http.createServer((req, res) => {
 });
 
 server.listen(PORT, HOST, () => {
-  console.log(`Tukar QR listening on http://${HOST}:${PORT}`);
+  console.log(`DuitNow QR Restorer listening on http://${HOST}:${PORT}`);
 });
 
 for (const signal of ['SIGINT', 'SIGTERM']) {

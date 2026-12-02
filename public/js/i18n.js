@@ -2,12 +2,12 @@
 (function (global) {
   'use strict';
 
-  const STORAGE_KEY = 'tukarqr-locale';
+  const STORAGE_KEY = 'duitnow-qr-restorer-locale';
 
   const STRINGS = {
     en: {
-      pageTitle: 'Tukar QR – DuitNow QR Restorer',
-      brand: 'Tukar QR',
+      pageTitle: 'DuitNow QR Restorer',
+      brand: 'DuitNow QR Restorer',
       tagline: 'Restore blurry DuitNow QR photos into a clear QR you can scan',
       tabUpload: 'Upload',
       tabCamera: 'Camera',
@@ -63,7 +63,7 @@
       showHelp: 'How to use',
       footerNote: 'Runs in your browser. Your QR data stays on your device.',
       ratingTitle: 'How was your experience?',
-      ratingDesc: 'Rate Tukar QR to help us improve it.',
+      ratingDesc: 'Rate DuitNow QR Restorer to help us improve it.',
       ratingFeedbackLabel: 'What can we improve? (optional)',
       ratingPlaceholder: 'Tell us about a problem or an idea…',
       ratingMin: 'Please write at least 10 characters, or leave it empty.',
@@ -94,8 +94,8 @@
       shareTitle: 'DuitNow QR',
     },
     ms: {
-      pageTitle: 'Tukar QR – Pemulih DuitNow QR',
-      brand: 'Tukar QR',
+      pageTitle: 'DuitNow QR Restorer – Pemulih DuitNow QR',
+      brand: 'DuitNow QR Restorer',
       tagline: 'Pulihkan gambar DuitNow QR yang kabur menjadi QR yang jelas dan boleh diimbas',
       tabUpload: 'Muat naik',
       tabCamera: 'Kamera',
@@ -151,7 +151,7 @@
       showHelp: 'Cara guna',
       footerNote: 'Berjalan dalam pelayar anda. Data QR kekal pada peranti anda.',
       ratingTitle: 'Bagaimana pengalaman anda?',
-      ratingDesc: 'Nilai Tukar QR untuk membantu kami memperbaikinya.',
+      ratingDesc: 'Nilai DuitNow QR Restorer untuk membantu kami memperbaikinya.',
       ratingFeedbackLabel: 'Apa yang boleh kami perbaiki? (pilihan)',
       ratingPlaceholder: 'Beritahu kami tentang masalah atau idea…',
       ratingMin: 'Sila tulis sekurang-kurangnya 10 aksara, atau biarkan kosong.',
