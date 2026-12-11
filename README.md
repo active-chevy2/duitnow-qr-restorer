@@ -18,6 +18,10 @@ Put your reverse proxy (for example YunoHost's nginx) in front of `http://127.0.
 
 Set `DISCORD_RATING_WEBHOOK_URL` in `.env` to receive star ratings and feedback in a Discord channel. Leave it blank to turn ratings off. The app works without it.
 
+## Credits and licence
+
+DuitNow QR Restorer is based in part on [Tukar QR](https://github.com/shahrulestar/tukarqr) by Sharul Estar, which is released under the MIT Licence. Parts of the DuitNow checks and the bank name list come from that project. See [NOTICE.md](NOTICE.md) for what was adapted and the original licence text. This project is separate from Tukar QR and is not endorsed by its author.
+
 ## Update
 
 ```bash

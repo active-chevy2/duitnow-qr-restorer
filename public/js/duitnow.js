@@ -1,4 +1,7 @@
-/* DuitNow (Malaysia EMVCo) payload checks and name lookups. */
+/* DuitNow (Malaysia EMVCo) payload checks and name lookups.
+ * The acquirer table, payload checks and CRC-16 check are adapted from
+ * Tukar QR by Sharul Estar (MIT Licence). See NOTICE.md.
+ */
 (function (global) {
   'use strict';
 
