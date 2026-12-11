@@ -32,6 +32,18 @@ Files changed:
 - Root cause: OpenShip's internal nginx proxy was configured to route to container named `tukarqr`; renaming broke routing
 - All user-visible brand text ("DuitNow QR Restorer") preserved; Docker infrastructure naming kept as `tukarqr` for compatibility
 
+### 2026-12 — Credit to Tukar QR (MIT)
+Files changed:
+| File | What changed |
+|------|-------------|
+| `LICENSE` | Changed from WTFPL to MIT, with the Tukar QR and DuitNow QR Restorer copyright lines |
+| `NOTICE.md` | New: credits Tukar QR and Sharul Estar, lists the adapted parts, includes Tukar QR's MIT notice |
+| `README.md` | New "Credits and licence" section |
+| `Dockerfile` | Copies `LICENSE` and `NOTICE.md` into the runtime image |
+| `public/index.html` | Footer credit line linking to Tukar QR |
+| `public/js/duitnow.js` | Header comment marking the adapted code |
+| `public/sw.js` | `CACHE_NAME` bumped to `duitnow-qr-restorer-v2` |
+
 ## Backlog / Future
 - P2: Update any social meta tags (og:title, twitter:title) to match new brand
 - P2: Consider adding a favicon/logo that reflects the DuitNow QR Restorer branding
