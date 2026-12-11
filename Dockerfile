@@ -21,6 +21,7 @@ ENV NODE_ENV=production \
 RUN addgroup -S -g 1001 app && adduser -S -u 1001 -G app app
 
 COPY server.js ./
+COPY LICENSE NOTICE.md ./
 COPY public ./public
 COPY --from=vendor /out ./public/vendor
 
