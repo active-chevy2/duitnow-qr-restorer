@@ -13,7 +13,7 @@
  * Bump CACHE_NAME whenever any cached file changes, so users get the new version.
  */
 
-const CACHE_NAME = 'duitnow-qr-restorer-v1';
+const CACHE_NAME = 'duitnow-qr-restorer-v2';
 const SHELL_URL = '/index.html';
 
 const CORE_ASSETS = [
