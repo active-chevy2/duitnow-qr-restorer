@@ -29,3 +29,7 @@ DuitNow QR Restorer is based in part on [Tukar QR](https://github.com/shahrulest
 ```bash
 docker compose up -d --build
 ```
+
+## SEO
+
+The site is indexed at `https://duitnow-qr-restorer.obulou.one` (English at `/`, Malay at `/ms/`). The two pages are generated from `scripts/index.template.html` and the text in `public/js/i18n.js`. After changing either, run `node scripts/build-pages.js`. `public/robots.txt` and `public/sitemap.xml` list the pages for search engines.
