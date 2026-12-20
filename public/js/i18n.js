@@ -6,7 +6,7 @@
 
   const STRINGS = {
     en: {
-      pageTitle: 'DuitNow QR Restorer',
+      pageTitle: 'DuitNow QR Restorer – Fix Blurry DuitNow QR Codes Online (Free)',
       brand: 'DuitNow QR Restorer',
       tagline: 'Restore blurry DuitNow QR photos into a clear QR you can scan',
       tabUpload: 'Upload',
@@ -92,9 +92,30 @@
       toastPaste: 'No image found. Copy an image first, or use the upload button.',
       toastPasteBlocked: 'Clipboard access was blocked. Use the upload button instead.',
       shareTitle: 'DuitNow QR',
+      seoWhyTitle: 'Why use DuitNow QR Restorer?',
+      seoWhy1: 'Free and no sign-up. Restore up to 10 QR images at a time.',
+      seoWhy2: 'Private. Your image is processed in your browser and never uploaded.',
+      seoWhy3: 'Works with JPG, PNG, WebP and HEIC photos, from upload, paste or camera.',
+      seoWhy4: 'Checks that the code is a valid Malaysian DuitNow QR before it makes the new image.',
+      seoWhy5: 'Download, copy or share the clear QR, or download many at once as a ZIP.',
+      seoIntro: 'Is your DuitNow QR too blurry, small or compressed for your bank app to scan? DuitNow QR Restorer rebuilds it as a sharp, high-resolution QR code in seconds.',
+      seoHowTitle: 'How to restore a blurry DuitNow QR code',
+      seoFaqTitle: 'Frequently asked questions',
+      faq1q: 'What is a DuitNow QR code?',
+      faq1a: 'DuitNow QR is the national QR payment standard in Malaysia. One QR code can receive payments from many banks and e-wallets.',
+      faq2q: 'Why does my DuitNow QR not scan?',
+      faq2a: 'Photos and screenshots are often blurry, low resolution, cropped, or compressed by chat apps. Scanners then cannot read the small squares of the code.',
+      faq3q: 'Is it safe? Do you upload my QR?',
+      faq3a: 'It is safe. Everything happens in your browser, and your photo and QR data stay on your device. Only an optional star rating and feedback are sent to the server.',
+      faq4q: 'Is DuitNow QR Restorer free?',
+      faq4a: 'Yes. It is free and you do not need an account.',
+      faq5q: 'Does it change the payment details?',
+      faq5a: 'No. It reads the data in your QR and draws a new, clean QR with the same data. Always check the recipient name and amount before you pay.',
+      faq6q: 'Which image formats can I use?',
+      faq6a: 'JPG, PNG, WebP and HEIC photos, up to 30 MB each. You can paste an image, upload files, or use your camera.',
     },
     ms: {
-      pageTitle: 'DuitNow QR Restorer – Pemulih DuitNow QR',
+      pageTitle: 'DuitNow QR Restorer – Pulihkan DuitNow QR Kabur Dalam Talian (Percuma)',
       brand: 'DuitNow QR Restorer',
       tagline: 'Pulihkan gambar DuitNow QR yang kabur menjadi QR yang jelas dan boleh diimbas',
       tabUpload: 'Muat naik',
@@ -180,17 +201,43 @@
       toastPaste: 'Tiada imej dijumpai. Salin imej dahulu, atau guna butang muat naik.',
       toastPasteBlocked: 'Akses papan klip disekat. Guna butang muat naik.',
       shareTitle: 'DuitNow QR',
+      seoWhyTitle: 'Kenapa guna DuitNow QR Restorer?',
+      seoWhy1: 'Percuma dan tanpa pendaftaran. Pulihkan sehingga 10 imej QR sekali gus.',
+      seoWhy2: 'Peribadi. Imej anda diproses dalam pelayar dan tidak pernah dimuat naik.',
+      seoWhy3: 'Menyokong foto JPG, PNG, WebP dan HEIC, melalui muat naik, tampal atau kamera.',
+      seoWhy4: 'Menyemak kod ialah DuitNow QR Malaysia yang sah sebelum imej baharu dibuat.',
+      seoWhy5: 'Muat turun, salin atau kongsi QR yang jelas, atau muat turun banyak imej sekali gus dalam ZIP.',
+      seoIntro: 'DuitNow QR anda terlalu kabur, kecil atau termampat untuk diimbas oleh aplikasi bank? DuitNow QR Restorer membina semula kod QR yang tajam dan beresolusi tinggi dalam beberapa saat.',
+      seoHowTitle: 'Cara memulihkan kod DuitNow QR yang kabur',
+      seoFaqTitle: 'Soalan lazim',
+      faq1q: 'Apakah kod DuitNow QR?',
+      faq1a: 'DuitNow QR ialah standard pembayaran QR kebangsaan di Malaysia. Satu kod QR boleh menerima bayaran daripada banyak bank dan e-dompet.',
+      faq2q: 'Kenapa DuitNow QR saya tidak boleh diimbas?',
+      faq2a: 'Foto dan tangkapan skrin selalunya kabur, beresolusi rendah, terpotong atau dimampatkan oleh aplikasi sembang. Pengimbas tidak dapat membaca petak kecil pada kod itu.',
+      faq3q: 'Adakah ia selamat? Adakah QR saya dimuat naik?',
+      faq3a: 'Ia selamat. Semuanya berlaku dalam pelayar anda, dan foto serta data QR kekal pada peranti anda. Hanya penilaian bintang dan maklum balas pilihan yang dihantar ke pelayan.',
+      faq4q: 'Adakah DuitNow QR Restorer percuma?',
+      faq4a: 'Ya. Ia percuma dan anda tidak perlu akaun.',
+      faq5q: 'Adakah butiran pembayaran diubah?',
+      faq5a: 'Tidak. Ia membaca data dalam QR anda dan melukis QR baharu yang bersih dengan data yang sama. Sentiasa semak nama penerima dan jumlah sebelum membayar.',
+      faq6q: 'Format imej apa yang boleh digunakan?',
+      faq6a: 'Foto JPG, PNG, WebP dan HEIC, sehingga 30 MB setiap satu. Anda boleh tampal imej, muat naik fail, atau guna kamera.',
     },
   };
 
+  const MS_PATH = /^\/ms(\/|$)/;
+
   function detectLocale() {
+    if (MS_PATH.test(location.pathname)) return 'ms';
     try {
-      const saved = localStorage.getItem(STORAGE_KEY);
-      if (saved === 'en' || saved === 'ms') return saved;
+      if (localStorage.getItem(STORAGE_KEY) === 'ms') {
+        location.replace('/ms/' + location.search + location.hash);
+        return 'ms';
+      }
     } catch (_) {
       /* storage may be blocked; fall through */
     }
-    return (navigator.language || 'en').toLowerCase().startsWith('ms') ? 'ms' : 'en';
+    return 'en';
   }
 
   let locale = detectLocale();
@@ -228,6 +275,10 @@
       localStorage.setItem(STORAGE_KEY, next);
     } catch (_) {
       /* ignore */
+    }
+    const target = next === 'ms' ? '/ms/' : '/';
+    if (MS_PATH.test(location.pathname) !== (next === 'ms')) {
+      history.replaceState(null, '', target + location.search + location.hash);
     }
     apply();
     window.dispatchEvent(new Event('localechange'));

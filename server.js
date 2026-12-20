@@ -37,9 +37,11 @@ const MIME_TYPES = {
   '.svg': 'image/svg+xml',
   '.ico': 'image/x-icon',
   '.txt': 'text/plain; charset=utf-8',
+  '.xml': 'application/xml; charset=utf-8',
+  '.jpg': 'image/jpeg',
 };
 
-const NO_CACHE_PATHS = new Set(['sw.js', 'manifest.webmanifest']);
+const NO_CACHE_PATHS = new Set(['sw.js', 'manifest.webmanifest', 'robots.txt', 'sitemap.xml']);
 
 const SECURITY_HEADERS = {
   'X-Content-Type-Options': 'nosniff',
@@ -261,6 +263,10 @@ const server = http.createServer((req, res) => {
 
   if (pathname === '/healthz') {
     return send(res, 200, 'ok', { 'Content-Type': 'text/plain; charset=utf-8' });
+  }
+
+  if (pathname === '/ms') {
+    return send(res, 301, '', { Location: '/ms/' });
   }
 
   if (pathname === '/api/rating') {

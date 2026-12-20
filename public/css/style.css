@@ -470,3 +470,18 @@ textarea {
   text-align: center;
   padding-bottom: 16px;
 }
+
+.seo {
+  margin: 32px 0 16px;
+  line-height: 1.6;
+}
+
+.seo .h2 { margin-top: 28px; }
+.seo .h3 { margin: 18px 0 4px; }
+.seo p { margin: 0 0 8px; }
+
+.lang-links {
+  display: flex;
+  gap: 16px;
+  font-size: 14px;
+}

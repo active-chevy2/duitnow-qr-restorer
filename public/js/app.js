@@ -734,7 +734,10 @@
     window.addEventListener('localechange', refresh);
 
     document.querySelectorAll('[data-locale]').forEach((button) => {
-      button.addEventListener('click', () => TQ.i18n.setLocale(button.dataset.locale));
+      button.addEventListener('click', (event) => {
+        event.preventDefault();
+        TQ.i18n.setLocale(button.dataset.locale);
+      });
     });
 
     document.querySelectorAll('[data-tab]').forEach((tab) => {
