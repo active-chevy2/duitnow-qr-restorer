@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://duitnow-qr-restorer.obulou.one/sitemap.xml
+Sitemap: https://mutaqr.obulou.one/sitemap.xml

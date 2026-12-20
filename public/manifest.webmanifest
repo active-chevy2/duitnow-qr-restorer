@@ -1,7 +1,7 @@
 {
   "id": "/",
-  "name": "DuitNow QR Restorer",
-  "short_name": "DuitNow QR Restorer",
+  "name": "MutaQR",
+  "short_name": "MutaQR",
   "description": "Upgrade your DuitNow QR codes to sharp images instantly in your browser—private and never uploaded.",
   "lang": "en",
   "start_url": "/",

@@ -1,4 +1,4 @@
-/* DuitNow QR Restorer: page logic. Plain browser JavaScript, no framework. */
+/* MutaQR: page logic. Plain browser JavaScript, no framework. */
 (function () {
   'use strict';
 
@@ -14,10 +14,10 @@
   const HARD_MAX_DIM = 4096; // larger photos are refused
 
   const KEYS = {
-    settings: 'duitnow-qr-restorer-settings',
-    rated: 'duitnow-qr-restorer-rated',
-    welcomed: 'duitnow-qr-restorer-welcomed',
-    alertHidden: 'duitnow-qr-restorer-alert-hidden',
+    settings: 'mutaqr-settings',
+    rated: 'mutaqr-rated',
+    welcomed: 'mutaqr-welcomed',
+    alertHidden: 'mutaqr-alert-hidden',
   };
 
   const DEFAULT_SETTINGS = {
