@@ -7,7 +7,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const ROOT = path.join(__dirname, '..');
-const SITE = 'https://duitnow-qr-restorer.obulou.one';
+const SITE = 'https://mutaqr.obulou.one';
 
 const i18nSource = fs.readFileSync(path.join(ROOT, 'public/js/i18n.js'), 'utf8');
 const start = i18nSource.indexOf('const STRINGS = ') + 'const STRINGS = '.length;
