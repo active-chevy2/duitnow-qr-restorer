@@ -1,7 +1,7 @@
 'use strict';
 
 /*
- * DuitNow QR Restorer service worker.
+ * MutaQR service worker.
  *
  * Strategy:
  * - The whole app is static and runs in the browser, so the shell is cached
@@ -13,7 +13,7 @@
  * Bump CACHE_NAME whenever any cached file changes, so users get the new version.
  */
 
-const CACHE_NAME = 'duitnow-qr-restorer-v3';
+const CACHE_NAME = 'mutaqr-v3';
 const SHELL_URL = '/index.html';
 
 const CORE_ASSETS = [

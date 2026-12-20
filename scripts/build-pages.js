@@ -50,7 +50,7 @@ function jsonLd(lang) {
     {
       '@type': 'WebApplication',
       '@id': `${SITE}/#app`,
-      name: 'DuitNow QR Restorer',
+      name: 'MutaQR',
       url: meta.canonical,
       description: meta.desc,
       applicationCategory: 'UtilitiesApplication',

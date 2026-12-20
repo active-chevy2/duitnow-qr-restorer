@@ -1,6 +1,6 @@
 # Notice and Credits
 
-DuitNow QR Restorer is based in part on **Tukar QR** by **Sharul Estar**. Tukar QR is released under the MIT Licence.
+MutaQR is based in part on **Tukar QR** by **Sharul Estar**. Tukar QR is released under the MIT Licence.
 
 - Original project: https://github.com/shahrulestar/tukarqr
 - Live site: https://tukarqr.my
@@ -41,4 +41,4 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-The rest of DuitNow QR Restorer is licensed under the MIT Licence in [LICENSE](LICENSE).
+The rest of MutaQR is licensed under the MIT Licence in [LICENSE](LICENSE).
